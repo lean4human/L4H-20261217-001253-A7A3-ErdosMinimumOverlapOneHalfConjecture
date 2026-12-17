@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-001253-A7A3-ErdosMinimumOverlapOneHalfConjecture",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "07cc4043ac75cee0bd2ce80c5fa7f002eaac9ddcc7d1cba388bbdbff8f0000b3",
+      "source": {
+        "revision": "dc4cc62b449f05a71cd16d8ee52550b681b2570f",
+        "path": "README.md",
+        "sha256": "7d255097cf1bf745409c6b725d9d9a2169940566841d89edc9097389934576ff",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems 36, opening statement and the following paragraph on the initial conjecture. Erdős, Problems and results in additive number theory, p. 135, paragraph beginning “A somewhat similar question is the following one”.",
+        "prior_credit": "Erdős posed the half-size threshold and gave the central interval example. Haugland’s 51-step construction, with Swinnerton-Dyer’s characterization of the limit, gives an upper bound below one half and therefore refutes the conjecture."
+      },
+      "reading": {
+        "en": {
+          "statement": "Erdős conjectured that the sharp guaranteed asymptotic fraction is $\\frac12$.\n\nFor every $\\varepsilon>0$, there is a positive integer $N_0$ such that, for every $N\\ge N_0$ and every balanced partition, some $d\\in\\mathbb{Z}$ satisfies $r_{A,B}(d)\\ge(\\frac12-\\varepsilon)N$.\n\nFor every $\\varepsilon>0$ and every nonnegative integer $N_0$, there is a positive integer $N\\ge N_0$ and a balanced partition for which $r_{A,B}(d)\\le(\\frac12+\\varepsilon)N$ for all $d\\in\\mathbb{Z}$.",
+          "title": "Erdős’s One-Half Conjecture for the Minimum Overlap Problem",
+          "value": "Formalize Erdős’s initial proposed constant by stating both the uniform guarantee and the matching asymptotic upper bound."
+        },
+        "zh": {
+          "statement": "Erdős 猜测，渐近意义下能保证的最佳比例是 $\\frac12$。\n\n对每个 $\\varepsilon>0$，存在正整数 $N_0$，使得对每个 $N\\ge N_0$ 及其任意等分，都有某个 $d\\in\\mathbb{Z}$ 满足 $r_{A,B}(d)\\ge(\\frac12-\\varepsilon)N$。\n\n对每个 $\\varepsilon>0$ 和每个非负整数 $N_0$，存在正整数 $N\\ge N_0$ 及其一个等分，使每个 $d\\in\\mathbb{Z}$ 都满足 $r_{A,B}(d)\\le(\\frac12+\\varepsilon)N$。",
+          "title": "Erdős 最小重叠问题的一半猜想",
+          "value": "同时刻画对所有等分的统一保证和匹配的渐近上界，固定 Erdős 最初猜测的常数。"
+        }
+      }
+    }
+  }
 }
